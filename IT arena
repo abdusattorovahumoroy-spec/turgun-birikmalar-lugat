@@ -1,0 +1,13 @@
+Raqamli Muhit Testi
+
+Ota-ona 15 ta savolga javob beradi, dastur bolaning virtual muhitga qaramligini 5 sohada foizlarda ko‘rsatadi. Bu klinik tashxis emas, umumiy skrining vositasi.
+
+## Imkoniyatlari
+- Ikki yosh guruhi: 3–6 va 7–12 yosh
+- Natija: foiz, daraja va sohalar bo‘yicha profil
+- Avtomatik tavsiyalar va 7 kunlik kamaytirish rejasi
+- Bolalar profili va vaqt bo‘yicha o‘zgarish grafigi
+- Excel eksporti, PDF chop etish
+
+## Texnologiyalar
+React, Recharts, SheetJS
